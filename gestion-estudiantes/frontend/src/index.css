@@ -1,0 +1,35 @@
+:root {
+  --epn-blue: #1A2F6E;
+  --epn-red: #C41E3A;
+  --epn-gold: #c9a84c;
+
+  --epn-blue-dark: #0f1f4a;
+  --epn-blue-light: #2a4a9e;
+  --epn-red-dark: #9e1429;
+  --epn-red-light: #e0505a;
+  --epn-gold-light: #e0c86a;
+
+  --epn-bg: #f4f5f7;
+  --epn-text: #1a1a1a;
+  --epn-text-light: #555;
+  --epn-white: #fff;
+  --epn-border: #ccc;
+  --epn-success: #2e7d32;
+  --epn-error: var(--epn-red);
+  --epn-radius: 6px;
+  --epn-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --epn-font: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--epn-font);
+  background: var(--epn-bg);
+  color: var(--epn-text);
+  min-height: 100vh;
+}

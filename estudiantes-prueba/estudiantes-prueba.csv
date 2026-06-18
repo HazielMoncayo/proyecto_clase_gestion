@@ -1,0 +1,501 @@
+nombre,apellido,paisNacimiento,ciudadNacimiento,cedula,fechaNacimiento,direccion,telefono
+Ricardo,Ramos,Ecuador,Loja,2320022425,1997-07-10,Av. Solano 76,0982865892
+Alejandro,Ramos,Ecuador,Portoviejo,0830926028,1994-08-06,Av. Patria 283,0911289112
+Karina,González,Ecuador,Cuenca,1156287342,1991-10-11,Av. Loja 301,0953606540
+Luis,Romero,Ecuador,Manta,1123503508,2002-12-06,Calle Olmedo 179,0987495558
+Valentina,Navarro,Ecuador,Machala,0619981558,2003-08-27,Av. Loja 114,0972434734
+Luis,Vásquez,Ecuador,Quito,1925962860,2002-05-26,Calle Sucre 453,0910809136
+Carlos,Rojas,Ecuador,Manta,0524762820,1993-05-23,Av. España 513,0946707110
+María,Ortiz,Ecuador,Quito,1054749617,1998-04-21,Av. Eloy Alfaro 149,0954606727
+Gustavo,Medina,Ecuador,Machala,0231471871,1997-08-09,Calle Junín 555,0962520413
+Vicente,Vásquez,Ecuador,Machala,1528411695,1999-06-26,Calle Montalvo 47,0924524161
+Juan,Delgado,Ecuador,Loja,0607274339,2002-06-14,Av. 10 de Agosto 445,0987396833
+Liliana,Martínez,Ecuador,Quito,0628920019,2000-07-08,Av. América 143,0933890902
+Mauricio,Ramos,Ecuador,Ambato,0409336757,2005-04-07,Calle Olmedo 138,0922470122
+Laura,Méndez,Ecuador,Cuenca,2400875809,2004-03-17,Av. Solano 434,0913248305
+Cristian,Méndez,Ecuador,Cuenca,1517058911,1995-12-28,Av. Patria 470,0951979849
+Isabella,Bravo,Ecuador,Quito,1909755462,1992-12-14,Av. Amazonas 909,0943703276
+Carolina,Reyes,Ecuador,Cuenca,0957392145,1990-07-04,Calle Bolívar 771,0945622987
+Eduardo,Delgado,Ecuador,Portoviejo,2140291515,1991-02-13,Calle Sucre 996,0944639455
+Fernanda,Reyes,Ecuador,Portoviejo,1234623328,1992-03-03,Av. Eloy Alfaro 5,0914971361
+Héctor,Gómez,Ecuador,Loja,1402798662,2003-11-11,Av. Loja 987,0951308621
+Javier,Herrera,Ecuador,Quito,1029493747,1992-07-23,Calle Olmedo 356,0987518917
+Jorge,Delgado,Ecuador,Manta,0827792367,2005-12-19,Av. España 251,0909803411
+Enrique,Domínguez,Ecuador,Portoviejo,2159800586,2005-02-18,Av. Shyris 479,0917589615
+Óscar,González,Ecuador,Quito,0427712252,1998-06-24,Calle Colón 977,0917336370
+Claudia,Guerrero,Ecuador,Ambato,1527486847,1993-06-03,Calle Olmedo 212,0997190113
+Roberto,Romero,Ecuador,Manta,2407269204,1998-01-11,Calle Chimborazo 677,0933462708
+Luis,Reyes,Ecuador,Guayaquil,0716172077,1994-01-22,Calle Junín 227,0921930066
+Pablo,Moreno,Ecuador,Cuenca,2120874520,2004-06-03,Av. Patria 968,0944284722
+Juan,Vargas,Ecuador,Portoviejo,0157690363,1995-08-24,Calle Montalvo 489,0983628205
+Ricardo,Campos,Ecuador,Guayaquil,0705126860,1990-11-02,Av. Shyris 660,0945509068
+Gabriela,Cortés,Ecuador,Loja,0423426949,1990-12-27,Av. Loja 513,0931009824
+Arturo,Rodríguez,Ecuador,Guayaquil,0603637273,1990-06-23,Calle Junín 350,0971395750
+Valentina,Carrillo,Ecuador,Machala,1306088970,1995-12-23,Calle Olmedo 681,0916342554
+Diego,Castillo,Ecuador,Cuenca,1417338728,2002-01-15,Av. Patria 450,0991691012
+Ricardo,Gutiérrez,Ecuador,Quito,0855682845,1997-09-10,Calle Chimborazo 578,0941349701
+Natalia,Cortés,Ecuador,Guayaquil,0948015565,1994-09-02,Av. Eloy Alfaro 605,0951360439
+Francisco,Cortés,Ecuador,Machala,0415364934,2001-07-18,Calle Chimborazo 886,0918730858
+Lucía,Mendoza,Ecuador,Loja,1856280837,2003-02-05,Calle Bolívar 831,0959855252
+Eduardo,Espinoza,Ecuador,Machala,1204728230,1995-11-22,Calle Colón 765,0951927478
+Valentina,Castillo,Ecuador,Machala,1043835295,1998-11-09,Av. Eloy Alfaro 824,0992590544
+Jorge,González,Ecuador,Cuenca,1550593113,1993-08-24,Av. 10 de Agosto 129,0994902534
+Ricardo,Medina,Ecuador,Guayaquil,0540888450,1993-09-10,Av. Patria 11,0985259698
+Ricardo,Vásquez,Ecuador,Cuenca,2437955913,1995-02-19,Av. Amazonas 979,0916746996
+Juan,Jiménez,Ecuador,Manta,1158332880,2005-11-10,Calle Aguirre 157,0993398988
+Sofía,Mendoza,Ecuador,Machala,0158891481,1997-04-26,Calle 9 de Octubre 347,0990434416
+Mariana,Espinoza,Ecuador,Loja,1847652805,2003-01-17,Av. Patria 903,0981354081
+Karina,Gómez,Ecuador,Guayaquil,1302883747,1993-12-12,Calle Junín 688,0990059030
+María,García,Ecuador,Portoviejo,1518430200,1993-05-03,Av. Eloy Alfaro 328,0914078409
+Francisco,López,Ecuador,Portoviejo,2350181943,2001-06-18,Calle Sucre 827,0980499558
+Andrea,Navarro,Ecuador,Manta,0644889024,1998-12-15,Av. Amazonas 45,0944741052
+Camila,Cabrera,Ecuador,Quito,2114313295,2003-06-23,Av. Eloy Alfaro 356,0942767915
+Carolina,Ruiz,Ecuador,Guayaquil,2027866645,1995-06-11,Av. 10 de Agosto 842,0976154010
+Isabella,Peña,Ecuador,Cuenca,1027537727,1992-12-06,Calle Bolívar 403,0930082532
+Camila,Sánchez,Ecuador,Loja,0334846045,1995-11-06,Calle Cevallos 256,0915938649
+Jorge,Ramos,Ecuador,Machala,2135263297,1996-06-06,Calle Olmedo 90,0995464331
+Roberto,Gómez,Ecuador,Guayaquil,0813031788,1998-05-15,Av. Loja 176,0946873951
+Laura,Salazar,Ecuador,Portoviejo,0346768708,1991-08-21,Av. Amazonas 279,0972226655
+Patricia,Navarro,Ecuador,Manta,0115114456,2000-08-04,Av. Patria 172,0953970415
+Óscar,Rodríguez,Ecuador,Cuenca,1251690424,1998-02-22,Av. 10 de Agosto 84,0915363565
+Marco,Aguilar,Ecuador,Guayaquil,1812186508,2005-07-22,Calle Sucre 909,0992286151
+Raúl,Ruiz,Ecuador,Cuenca,0620552331,1994-07-09,Calle Olmedo 613,0966839175
+Héctor,López,Ecuador,Cuenca,0804062131,2001-05-12,Av. República 977,0964934677
+Eduardo,Núñez,Ecuador,Ambato,0914435870,1992-05-06,Av. Patria 836,0964483741
+Claudia,Flores,Ecuador,Ambato,0527586242,1996-08-17,Calle Montalvo 115,0927884086
+Enrique,Paredes,Ecuador,Guayaquil,1706616446,2005-12-20,Av. América 648,0945367328
+Carmen,Navarro,Ecuador,Portoviejo,0215914920,2000-10-21,Av. República 682,0998835785
+Javier,Ríos,Ecuador,Guayaquil,0141399311,1993-12-08,Calle Colón 828,0972624558
+Pablo,Pérez,Ecuador,Loja,0413502097,1997-10-08,Calle Bolívar 190,0961896982
+Laura,Rodríguez,Ecuador,Manta,1726632688,2004-09-20,Av. Eloy Alfaro 563,0940407194
+Melissa,Chávez,Ecuador,Ambato,1932490269,2001-09-26,Calle Chimborazo 7,0977547792
+Javier,Ortiz,Ecuador,Manta,0947974465,2002-03-05,Calle Bolívar 319,0958622275
+Alberto,Delgado,Ecuador,Portoviejo,2131868933,2000-01-01,Calle Sucre 654,0981853795
+Camila,Ortiz,Ecuador,Machala,1406914331,1990-10-21,Av. Shyris 230,0985849647
+Gabriela,Mendoza,Ecuador,Ambato,0231208877,1991-09-28,Av. Patria 420,0904174796
+Laura,Mendoza,Ecuador,Quito,0729404871,2002-04-10,Calle Colón 331,0951826275
+Daniela,Cabrera,Ecuador,Cuenca,1334647359,1990-05-05,Calle Olmedo 421,0990772984
+Francisco,Gómez,Ecuador,Portoviejo,2218238604,2004-03-05,Av. 10 de Agosto 866,0937808285
+Sebastián,Cárdenas,Ecuador,Machala,1446386474,1998-02-06,Calle Olmedo 656,0956824915
+Marco,Espinoza,Ecuador,Quito,1647407152,1995-05-11,Calle Cevallos 679,0943037371
+Carmen,Silva,Ecuador,Manta,2043904131,1998-01-27,Calle Colón 178,0997266414
+Mariana,Núñez,Ecuador,Cuenca,0707367801,2005-10-28,Calle Chimborazo 126,0950174644
+Liliana,Medina,Ecuador,Portoviejo,2311272104,1997-02-04,Calle Cevallos 542,0945110086
+Isabella,Rojas,Ecuador,Machala,0210803326,2003-06-20,Calle Bolívar 632,0926002595
+Luis,Salazar,Ecuador,Manta,1527516429,2000-05-16,Calle Sucre 28,0965367982
+Juan,Reyes,Ecuador,Guayaquil,2253148502,1993-03-08,Av. Shyris 399,0918401812
+Natalia,Morales,Ecuador,Ambato,0805006186,2004-10-28,Calle Junín 859,0984440282
+Karina,Paredes,Ecuador,Loja,0409458767,1996-09-13,Calle Colón 898,0938267104
+Rodrigo,Parra,Ecuador,Machala,1542858368,1993-11-15,Calle Junín 445,0957898648
+Roberto,Aguilar,Ecuador,Guayaquil,1406434546,2002-06-25,Calle Aguirre 339,0935124669
+Valeria,Ortiz,Ecuador,Guayaquil,0546594201,1991-08-11,Calle Chimborazo 40,0922836788
+Mauricio,Domínguez,Ecuador,Manta,2205246503,1991-05-27,Calle 9 de Octubre 499,0901387243
+Camila,Vargas,Ecuador,Portoviejo,0940620628,2000-03-09,Calle Bolívar 710,0973191596
+Ana,Flores,Ecuador,Cuenca,2329935270,2003-12-28,Av. Eloy Alfaro 645,0941626288
+Daniella,Núñez,Ecuador,Machala,0643372469,1994-04-11,Av. España 13,0942369470
+Fernando,Bravo,Ecuador,Quito,0829719962,1995-03-27,Calle Chimborazo 246,0909280033
+Ricardo,González,Ecuador,Guayaquil,0747486181,1991-05-15,Calle Sucre 912,0946118580
+Adriana,Castillo,Ecuador,Portoviejo,2353543206,1991-10-21,Av. República 475,0948990068
+Ricardo,Santana,Ecuador,Cuenca,0643548183,2001-01-09,Calle Colón 373,0980186299
+Verónica,Parra,Ecuador,Quito,0144529153,1994-08-15,Calle 9 de Octubre 171,0959376390
+Claudia,Chávez,Ecuador,Machala,1006212854,2003-11-19,Calle Cevallos 862,0981763013
+Miguel,Núñez,Ecuador,Quito,1710113554,1992-06-25,Av. Amazonas 592,0995666234
+Eduardo,Paredes,Ecuador,Loja,1810970309,2004-06-24,Calle Cevallos 166,0911449904
+Cristian,Reyes,Ecuador,Ambato,0707719621,1991-06-06,Av. Shyris 815,0967778405
+Daniela,Méndez,Ecuador,Manta,1442276679,1995-04-22,Av. España 596,0964256210
+Miguel,Morales,Ecuador,Portoviejo,1634976458,1992-10-04,Av. América 666,0968615180
+Sebastián,Medina,Ecuador,Loja,1809494626,1994-03-09,Calle 9 de Octubre 666,0935741208
+Laura,Molina,Ecuador,Ambato,0229069315,2000-02-23,Calle Sucre 646,0931814450
+Camila,Pérez,Ecuador,Loja,1636805564,2004-02-19,Calle Bolívar 527,0952937772
+Gabriela,Méndez,Ecuador,Cuenca,0642575591,1996-11-17,Av. Loja 416,0949996928
+Eduardo,Cabrera,Ecuador,Loja,1744343219,1996-07-20,Calle Chimborazo 32,0926055847
+Enrique,García,Ecuador,Loja,0336159785,1993-05-18,Av. Shyris 784,0916636494
+Carmen,Gutiérrez,Ecuador,Machala,1146638430,2005-08-11,Av. Patria 842,0979525448
+Diego,Medina,Ecuador,Cuenca,0243267986,1996-06-15,Calle Cevallos 9,0994007281
+Valeria,Vega,Ecuador,Loja,1237781081,1991-02-22,Calle 9 de Octubre 182,0937808409
+Raúl,Aguilar,Ecuador,Guayaquil,0230415804,2001-09-02,Calle 9 de Octubre 111,0934259788
+Daniela,Ríos,Ecuador,Quito,0249598038,1996-04-10,Calle Aguirre 154,0944100923
+Verónica,Núñez,Ecuador,Quito,2358961544,1999-06-06,Calle 9 de Octubre 621,0927447630
+Fernando,Ríos,Ecuador,Machala,0554339960,1991-11-05,Av. Patria 342,0906976956
+Arturo,Rojas,Ecuador,Guayaquil,2115465839,2001-10-14,Calle Cevallos 923,0911952714
+Verónica,Paredes,Ecuador,Machala,0749065314,1992-02-19,Calle 9 de Octubre 984,0996092952
+María,Torres,Ecuador,Portoviejo,0432980670,1996-06-21,Calle Cevallos 787,0987091048
+Ana,Pérez,Ecuador,Machala,0152858130,2002-06-05,Calle Sucre 845,0913259810
+Liliana,Cortés,Ecuador,Portoviejo,0800000713,1992-09-22,Calle Montalvo 390,0993006080
+Jorge,Salazar,Ecuador,Manta,0334948585,1996-07-01,Av. España 169,0992429475
+Fernanda,Suárez,Ecuador,Loja,1907914988,2001-05-15,Calle Olmedo 738,0964632705
+Sandra,Cabrera,Ecuador,Guayaquil,0623523248,1991-06-01,Av. Amazonas 393,0968614349
+Andrés,Martínez,Ecuador,Guayaquil,1925785378,2000-02-27,Av. Loja 759,0939875232
+Sebastián,Aguilar,Ecuador,Ambato,1959653815,2000-10-06,Av. España 435,0935803016
+Gustavo,Castillo,Ecuador,Loja,1237833817,1999-12-15,Av. Amazonas 832,0920187865
+Patricia,Guerrero,Ecuador,Manta,1648218871,2000-01-07,Calle Olmedo 317,0901621999
+Claudia,Rojas,Ecuador,Cuenca,1303095663,2001-12-15,Calle Olmedo 84,0934381080
+Arturo,Cortés,Ecuador,Loja,1027504990,1990-10-28,Calle Bolívar 804,0998602461
+Alberto,Vargas,Ecuador,Portoviejo,0440676799,1993-06-07,Av. Amazonas 384,0943806529
+Paola,Herrera,Ecuador,Loja,1012957435,1997-06-05,Calle Aguirre 138,0980019475
+Valentina,Pérez,Ecuador,Cuenca,0725978290,1991-01-27,Av. Loja 684,0988532425
+Mariana,Suárez,Ecuador,Machala,0907861884,2002-07-07,Calle Sucre 989,0970212128
+Karina,Vásquez,Ecuador,Cuenca,1940600628,2001-01-02,Calle 9 de Octubre 437,0900908331
+Pablo,Herrera,Ecuador,Manta,2304949858,2005-03-24,Calle Colón 716,0922026186
+Mariana,Santana,Ecuador,Quito,1757952138,1992-12-09,Av. Eloy Alfaro 868,0995163568
+Melissa,Navarro,Ecuador,Guayaquil,2345235051,1997-12-06,Av. Eloy Alfaro 824,0976626549
+Sebastián,Flores,Ecuador,Manta,0711217810,1998-05-13,Av. Solano 877,0917312370
+Pablo,Jiménez,Ecuador,Guayaquil,0614100824,1992-05-12,Calle Chimborazo 713,0930447202
+Verónica,Morales,Ecuador,Machala,2140993490,1994-12-03,Calle 9 de Octubre 434,0988882941
+Daniella,Parra,Ecuador,Machala,2301359390,1992-03-23,Av. Patria 117,0964431446
+Camila,Espinoza,Ecuador,Cuenca,0711308023,1997-01-12,Calle Montalvo 547,0936236442
+Juan,García,Ecuador,Cuenca,2033505047,1999-05-24,Av. América 95,0987908977
+Gustavo,Espinoza,Ecuador,Ambato,0510489875,1998-01-27,Av. Loja 762,0939352475
+Laura,Peña,Ecuador,Loja,1828769206,1999-09-03,Calle Chimborazo 152,0909771664
+Fernando,Aguilar,Ecuador,Cuenca,0617417274,1994-12-13,Av. Loja 574,0945156666
+Fernando,Medina,Ecuador,Loja,0113291462,2005-12-07,Av. Eloy Alfaro 197,0941050561
+Fernanda,Flores,Ecuador,Manta,0737054585,1991-12-04,Av. Amazonas 579,0997245483
+Adriana,Moreno,Ecuador,Machala,2145528127,1999-09-26,Calle Cevallos 36,0942797229
+Paola,Ramos,Ecuador,Manta,0736098138,2002-10-15,Av. Shyris 446,0964834659
+Arturo,Suárez,Ecuador,Manta,2254753045,2002-06-13,Av. Amazonas 497,0922311702
+Eduardo,Gutiérrez,Ecuador,Quito,1426036537,1999-01-02,Av. 10 de Agosto 893,0979788616
+Juan,Moreno,Ecuador,Ambato,0344426606,1997-01-16,Calle Sucre 662,0998636497
+Óscar,León,Ecuador,Manta,1553441799,2001-02-11,Calle Junín 700,0992029179
+Sandra,Cortés,Ecuador,Manta,0832481691,2001-05-27,Av. Eloy Alfaro 463,0975956563
+María,Silva,Ecuador,Manta,0247900434,1998-11-15,Calle Junín 848,0991853588
+Melissa,Cortés,Ecuador,Machala,1322858497,2004-10-07,Av. España 941,0988697108
+Miguel,Moreno,Ecuador,Ambato,1135276770,1996-10-06,Av. Loja 488,0951144083
+Vicente,Delgado,Ecuador,Cuenca,2438002038,1995-01-22,Av. Shyris 376,0987071180
+Luis,Vásquez,Ecuador,Machala,0127105781,1994-10-12,Calle Montalvo 29,0962340275
+Patricia,Guerrero,Ecuador,Quito,1709212912,1991-10-25,Calle Olmedo 661,0999962091
+Rodrigo,García,Ecuador,Ambato,1645976141,1999-12-27,Calle Cevallos 796,0983815165
+Karina,Chávez,Ecuador,Manta,0745835447,1991-06-12,Av. Amazonas 590,0967605200
+Eduardo,Martínez,Ecuador,Guayaquil,1800710400,1997-10-24,Calle Sucre 876,0953423286
+Gustavo,Martínez,Ecuador,Manta,0157597014,1998-11-27,Calle Sucre 847,0954903389
+Óscar,Gutiérrez,Ecuador,Manta,2321909869,1997-03-02,Av. 10 de Agosto 145,0947554745
+Laura,Cortés,Ecuador,Manta,2051218440,1991-03-24,Av. Shyris 335,0950729505
+Enrique,Ortiz,Ecuador,Manta,1513436442,2003-02-14,Av. Shyris 494,0903399226
+Laura,Ruiz,Ecuador,Cuenca,1959665033,1997-03-07,Av. España 210,0952306797
+Gabriela,Vargas,Ecuador,Ambato,0837299981,2001-09-05,Av. Amazonas 922,0982859673
+Fernando,Aguilar,Ecuador,Loja,1809409020,1999-05-11,Calle Bolívar 330,0953288649
+Arturo,Reyes,Ecuador,Machala,0139147995,1999-03-11,Av. Solano 210,0943804626
+Gabriela,Ortiz,Ecuador,Ambato,0434199444,1994-12-25,Calle Montalvo 160,0947678490
+Vicente,Navarro,Ecuador,Cuenca,2401827650,1995-06-05,Calle Olmedo 257,0973079843
+Diego,Guerrero,Ecuador,Cuenca,1530613817,2001-07-21,Av. América 920,0933288898
+Daniela,Cruz,Ecuador,Manta,1655955613,1990-02-14,Av. Eloy Alfaro 451,0907015794
+Enrique,Mendoza,Ecuador,Loja,2010396006,1997-01-14,Calle Montalvo 24,0941204387
+Ricardo,Moreno,Ecuador,Ambato,0846438109,1990-08-13,Av. Loja 599,0939605389
+Lucía,Reyes,Ecuador,Loja,1247285727,1996-11-01,Calle Aguirre 984,0945742741
+Sebastián,Vega,Ecuador,Manta,0351848338,1994-03-17,Calle Sucre 68,0961887061
+Vicente,García,Ecuador,Portoviejo,0223097965,2002-10-06,Av. Shyris 950,0957104931
+Daniela,Peña,Ecuador,Loja,1029862388,1997-01-09,Av. Solano 123,0940422336
+Arturo,Ramírez,Ecuador,Cuenca,1430693067,1991-06-19,Calle Bolívar 323,0947921110
+Javier,Ramírez,Ecuador,Portoviejo,1446083709,1997-01-08,Calle Colón 988,0975715647
+Verónica,López,Ecuador,Guayaquil,0418853396,1990-01-18,Calle Colón 362,0910107655
+Valeria,Morales,Ecuador,Portoviejo,0350135802,1991-04-25,Calle Junín 775,0960457564
+Sebastián,Moreno,Ecuador,Machala,1529746941,2000-05-07,Av. España 653,0960518594
+Paola,Mendoza,Ecuador,Portoviejo,0748626447,2002-11-13,Calle Olmedo 445,0958010110
+Jorge,Ríos,Ecuador,Loja,0916856370,2003-04-04,Av. Loja 268,0927305809
+Jorge,Vargas,Ecuador,Portoviejo,1159527876,1994-12-17,Calle Aguirre 857,0940359908
+Eduardo,Ortiz,Ecuador,Portoviejo,0711380915,2000-10-27,Av. Eloy Alfaro 561,0931378724
+Héctor,González,Ecuador,Guayaquil,0416920726,2001-01-15,Calle Junín 895,0903907926
+Raúl,García,Ecuador,Manta,0222576597,2004-01-03,Calle Cevallos 427,0937971636
+Valentina,Gutiérrez,Ecuador,Portoviejo,0110785532,2004-02-18,Calle 9 de Octubre 147,0912156214
+Alejandro,Vega,Ecuador,Portoviejo,1337340002,2000-08-28,Calle Chimborazo 979,0932665910
+Miguel,Domínguez,Ecuador,Machala,1516097258,2000-03-13,Av. República 503,0950355730
+Andrea,Ramos,Ecuador,Loja,1643774142,1999-10-27,Av. Loja 20,0996731134
+Valentina,Castillo,Ecuador,Ambato,1222151902,2001-06-13,Calle Junín 425,0978415178
+Verónica,Chávez,Ecuador,Machala,0420915076,1995-11-05,Calle 9 de Octubre 227,0914182043
+Diego,Gómez,Ecuador,Portoviejo,2436787960,2001-01-19,Calle Olmedo 962,0972670723
+Isabella,Paredes,Ecuador,Loja,0546088147,1990-10-06,Calle Chimborazo 194,0919908470
+María,Jiménez,Ecuador,Quito,2000949574,2002-08-20,Calle Montalvo 306,0936179863
+Verónica,Salazar,Ecuador,Loja,0242118842,1993-04-03,Av. Loja 839,0914032764
+Claudia,Vega,Ecuador,Guayaquil,0139082234,2002-09-21,Av. República 851,0975031969
+Gabriela,Carrillo,Ecuador,Portoviejo,1148407867,1993-08-28,Calle Montalvo 206,0985607899
+María,Vargas,Ecuador,Loja,0601885320,2002-04-15,Calle 9 de Octubre 401,0917026297
+Gabriela,Méndez,Ecuador,Loja,1017353655,2004-12-19,Av. Eloy Alfaro 270,0957735421
+Arturo,Martínez,Ecuador,Manta,0828652651,1993-09-05,Av. Patria 566,0952264668
+Cristian,León,Ecuador,Manta,1856481500,2001-11-19,Calle Junín 225,0999686963
+Patricia,Torres,Ecuador,Cuenca,1536745613,2000-04-11,Av. República 287,0919066019
+Carlos,Rodríguez,Ecuador,Cuenca,2318495500,1994-03-07,Av. España 660,0978816220
+Gabriela,Domínguez,Ecuador,Guayaquil,1024881771,2000-02-18,Av. Patria 447,0919387572
+Camila,López,Ecuador,Ambato,1622413225,1995-09-05,Av. Amazonas 602,0957062780
+María,Cruz,Ecuador,Cuenca,0957340714,1997-04-22,Calle Sucre 14,0937746883
+Karina,Cruz,Ecuador,Guayaquil,2032754059,2000-06-06,Calle Junín 923,0910024198
+Sebastián,Rojas,Ecuador,Machala,0740897210,1993-02-14,Av. República 118,0965793829
+Isabella,González,Ecuador,Manta,0327459459,1992-05-01,Calle 9 de Octubre 566,0918056305
+Verónica,Flores,Ecuador,Quito,1024185488,1996-10-26,Calle Aguirre 79,0929064590
+Jorge,Gutiérrez,Ecuador,Portoviejo,2326818339,2003-07-17,Calle Colón 22,0902249382
+Raúl,Mendoza,Ecuador,Portoviejo,2239051093,1994-01-28,Calle Cevallos 306,0982937004
+Héctor,Cabrera,Ecuador,Portoviejo,1937123386,1998-07-11,Av. Patria 754,0911932955
+Valentina,González,Ecuador,Manta,2324088018,1993-07-14,Calle Chimborazo 21,0910057407
+Daniella,Campos,Ecuador,Cuenca,1902395951,1990-11-09,Av. Eloy Alfaro 439,0909306186
+Paola,Vásquez,Ecuador,Guayaquil,1210523526,1993-01-03,Calle Olmedo 39,0957864889
+Patricia,Vega,Ecuador,Machala,1725036618,2001-04-11,Av. España 304,0906742965
+María,Cárdenas,Ecuador,Guayaquil,0532484938,2001-03-09,Av. Solano 882,0996908426
+Camila,Torres,Ecuador,Portoviejo,1333010476,1995-09-16,Calle Montalvo 565,0909323828
+Juan,Reyes,Ecuador,Quito,2330293115,1997-09-20,Av. Shyris 628,0948213022
+Ana,Parra,Ecuador,Guayaquil,2024909588,2003-10-25,Av. España 150,0922927731
+Marco,Ríos,Ecuador,Machala,0704710409,1997-06-14,Av. Amazonas 96,0937340477
+Claudia,Fuentes,Ecuador,Cuenca,0215780263,1998-10-28,Calle Olmedo 87,0915668599
+Natalia,Carrillo,Ecuador,Manta,1922557523,2001-05-21,Av. Patria 39,0946305373
+Óscar,Cortés,Ecuador,Guayaquil,0607226420,1992-08-26,Calle Olmedo 248,0918852059
+Camila,Bravo,Ecuador,Cuenca,0252625819,1999-03-14,Av. Loja 181,0907363717
+Mariana,Santana,Ecuador,Loja,1456613072,2000-12-03,Calle Cevallos 560,0940893200
+Roberto,López,Ecuador,Cuenca,0407048255,1997-03-20,Calle Montalvo 662,0980112822
+Valentina,Vargas,Ecuador,Quito,2338201094,1996-08-07,Av. Shyris 967,0903599921
+Ana,Peña,Ecuador,Cuenca,1022344756,1994-09-27,Calle Aguirre 3,0923618423
+Cristian,Santana,Ecuador,Loja,2354962702,2002-03-08,Calle 9 de Octubre 573,0979088512
+Sebastián,Gutiérrez,Ecuador,Manta,0153157995,2000-01-23,Av. Eloy Alfaro 373,0982511358
+Juan,Gómez,Ecuador,Manta,0915119549,1996-06-05,Calle Olmedo 849,0977426236
+Ricardo,Rodríguez,Ecuador,Portoviejo,1323711489,1993-10-17,Calle Aguirre 147,0994427257
+Fernando,Gómez,Ecuador,Manta,0721501872,1993-05-13,Calle Olmedo 959,0900755412
+Carolina,Cortés,Ecuador,Portoviejo,1334562673,1998-03-24,Calle Chimborazo 373,0984999240
+Valeria,Molina,Ecuador,Loja,1326468087,1995-03-01,Av. Solano 290,0994424565
+Eduardo,Vásquez,Ecuador,Loja,0648730588,1994-02-13,Av. Amazonas 230,0939356271
+Gustavo,García,Ecuador,Ambato,1915862328,2002-02-24,Av. Amazonas 958,0931629677
+Cristian,Méndez,Ecuador,Guayaquil,0951674266,1996-02-02,Av. España 906,0910007612
+Carolina,Chávez,Ecuador,Ambato,2348774668,2000-04-07,Calle Junín 250,0988215835
+Pablo,Bravo,Ecuador,Ambato,1330629930,1990-03-12,Calle Aguirre 556,0930950284
+Marco,Paredes,Ecuador,Guayaquil,0407565597,1992-03-06,Calle Sucre 881,0925979815
+Daniella,Cabrera,Ecuador,Quito,0543126429,2001-01-01,Calle 9 de Octubre 168,0914508713
+Alberto,Domínguez,Ecuador,Manta,2349368080,1998-12-24,Calle Montalvo 241,0930857664
+Arturo,Romero,Ecuador,Portoviejo,1241788502,2005-10-02,Av. República 784,0915175833
+Carmen,Martínez,Ecuador,Guayaquil,0818097800,1997-05-14,Av. 10 de Agosto 802,0929788159
+Cristian,Cabrera,Ecuador,Guayaquil,1606623146,2000-06-26,Calle Cevallos 987,0935522771
+Mauricio,Castillo,Ecuador,Loja,0558050316,1994-10-09,Av. Amazonas 105,0952939609
+Alberto,Parra,Ecuador,Ambato,0656817855,1993-02-02,Calle Chimborazo 251,0906436632
+Sebastián,Gutiérrez,Ecuador,Portoviejo,0736611419,2005-02-18,Calle Montalvo 900,0974797280
+Enrique,Fuentes,Ecuador,Quito,1740078884,2003-06-20,Av. América 831,0984006268
+Alberto,Pérez,Ecuador,Machala,1930840069,1997-12-03,Calle Chimborazo 502,0908514333
+Liliana,Parra,Ecuador,Manta,0737311399,1990-11-03,Calle Olmedo 459,0922654915
+Enrique,Mendoza,Ecuador,Loja,2238381368,2005-12-22,Calle Cevallos 813,0963488672
+Valentina,García,Ecuador,Loja,1353288127,2000-05-10,Av. Shyris 687,0939023189
+Karina,Bravo,Ecuador,Loja,1806193023,1995-07-13,Av. Loja 122,0953920170
+Verónica,Peña,Ecuador,Quito,0126614197,1992-03-16,Calle Sucre 213,0933894706
+Valeria,Fuentes,Ecuador,Manta,1718591421,2004-11-25,Av. Solano 458,0948992932
+Daniela,Torres,Ecuador,Loja,0156726788,1998-11-15,Calle Bolívar 126,0922092511
+Vicente,Navarro,Ecuador,Quito,1107421743,2002-10-07,Calle Olmedo 981,0991195026
+Verónica,León,Ecuador,Loja,2301971814,2004-08-09,Av. Amazonas 510,0931796072
+Pablo,Sánchez,Ecuador,Loja,2104644956,2000-09-20,Av. Amazonas 685,0980583386
+Héctor,Castillo,Ecuador,Ambato,0621630821,1999-11-22,Av. Patria 381,0997578270
+Sebastián,García,Ecuador,Loja,0641815709,1998-05-20,Av. Shyris 669,0979095362
+Daniela,Silva,Ecuador,Ambato,0546438961,1999-06-13,Av. España 258,0988808849
+Francisco,Núñez,Ecuador,Guayaquil,0724746383,1994-12-26,Calle Junín 191,0981862314
+Verónica,Ruiz,Ecuador,Manta,1313795740,1991-09-21,Av. 10 de Agosto 800,0909680374
+Liliana,Salazar,Ecuador,Guayaquil,0205567878,1996-11-11,Calle Olmedo 837,0901291555
+Verónica,Espinoza,Ecuador,Cuenca,1659794919,1996-04-12,Calle Olmedo 261,0997651885
+Fernanda,Guerrero,Ecuador,Portoviejo,2130322692,2004-04-19,Calle Colón 271,0967448616
+Pablo,Espinoza,Ecuador,Cuenca,0433787850,1993-05-13,Calle Sucre 128,0937776031
+Ana,Fuentes,Ecuador,Ambato,1651170522,2004-12-11,Calle Bolívar 15,0929965882
+Melissa,Mendoza,Ecuador,Machala,0549522845,2001-09-10,Av. América 352,0910762867
+Valentina,Domínguez,Ecuador,Ambato,1701349118,2004-10-08,Av. Solano 764,0994503177
+Gabriela,Morales,Ecuador,Loja,1803860327,1995-01-17,Calle Bolívar 951,0924200033
+Carlos,Martínez,Ecuador,Machala,0622029247,1999-12-15,Calle Montalvo 661,0948630489
+Javier,Navarro,Ecuador,Loja,1351057219,1990-01-14,Av. Shyris 890,0975302071
+Ana,Ruiz,Ecuador,Ambato,2254874726,1994-03-15,Av. República 430,0946951411
+Mariana,Delgado,Ecuador,Loja,1019473816,1994-05-12,Av. España 811,0979655547
+Jorge,Ramírez,Ecuador,Ambato,1036270740,2005-11-05,Calle Chimborazo 312,0907773838
+Alberto,Rodríguez,Ecuador,Quito,2107745040,2005-09-19,Av. Loja 610,0955918506
+Juan,Santana,Ecuador,Quito,2237467671,2002-10-26,Calle Chimborazo 280,0993145420
+Valeria,Bravo,Ecuador,Machala,1010715538,1992-12-20,Av. España 616,0940878742
+Carolina,Navarro,Ecuador,Guayaquil,1445020405,2002-11-28,Calle Montalvo 816,0921255661
+Marco,Delgado,Ecuador,Ambato,1705529491,2000-06-17,Av. Solano 133,0927436333
+Cristian,Rodríguez,Ecuador,Loja,1232102127,2004-06-12,Av. Eloy Alfaro 96,0959661095
+Laura,Cabrera,Ecuador,Ambato,0816087688,2001-12-22,Av. República 233,0944926411
+Sandra,Bravo,Ecuador,Cuenca,0102596541,2000-03-21,Av. Patria 387,0947052921
+Pablo,Parra,Ecuador,Guayaquil,0852109289,2004-08-08,Av. 10 de Agosto 796,0947638736
+Ricardo,Ríos,Ecuador,Guayaquil,1322237205,1995-06-05,Av. Eloy Alfaro 466,0947015618
+Mariana,Ríos,Ecuador,Machala,0155795008,1991-12-24,Calle 9 de Octubre 290,0912241855
+Jorge,Castro,Ecuador,Guayaquil,2243742042,2004-05-15,Av. Amazonas 452,0954278552
+Sofía,Moreno,Ecuador,Loja,0932682081,1997-07-22,Calle Aguirre 557,0928590834
+Claudia,Navarro,Ecuador,Manta,0840372510,2005-12-22,Av. América 742,0981066512
+Fernanda,Gutiérrez,Ecuador,Machala,1719536342,2001-05-19,Av. España 452,0974033730
+Sandra,Molina,Ecuador,Guayaquil,0256855933,1997-02-26,Av. Solano 893,0952244549
+Andrea,Vega,Ecuador,Guayaquil,0517468682,1991-08-06,Av. Shyris 204,0965635307
+Fernando,Rodríguez,Ecuador,Quito,0544107873,1998-11-15,Av. España 32,0931322011
+Mariana,Flores,Ecuador,Quito,1750092049,1995-08-18,Calle Montalvo 168,0928274757
+Jorge,Sánchez,Ecuador,Guayaquil,2036018071,1994-03-12,Calle Cevallos 411,0932067174
+Alberto,Fuentes,Ecuador,Machala,0328137245,2000-06-23,Av. Patria 75,0947046248
+Vicente,Molina,Ecuador,Machala,1434475040,2001-11-04,Av. 10 de Agosto 772,0956241836
+Diego,León,Ecuador,Quito,2129013138,1991-10-20,Av. Eloy Alfaro 997,0997839438
+Sandra,Jiménez,Ecuador,Portoviejo,1245723034,1994-01-12,Av. República 306,0994134848
+Raúl,Castro,Ecuador,Machala,2109108528,1993-12-17,Calle Montalvo 97,0995196093
+Ricardo,Vargas,Ecuador,Guayaquil,0345735187,1997-05-15,Av. Amazonas 647,0916640609
+Gabriela,Castillo,Ecuador,Cuenca,2033533064,1993-08-05,Av. España 404,0957546321
+Enrique,Guerrero,Ecuador,Ambato,0350250965,2002-02-24,Calle Colón 796,0940377715
+Melissa,Ruiz,Ecuador,Machala,1750280792,2001-11-25,Av. República 955,0931462925
+Mauricio,Flores,Ecuador,Quito,1923552416,1998-01-15,Calle Colón 752,0930744604
+Alberto,Santana,Ecuador,Guayaquil,1458075767,2004-02-28,Av. República 878,0964314884
+Ana,Aguilar,Ecuador,Portoviejo,1402020158,1999-02-07,Av. Eloy Alfaro 298,0994496872
+Gustavo,Torres,Ecuador,Cuenca,1451612558,1992-02-21,Calle Olmedo 923,0932262705
+Paola,López,Ecuador,Manta,2015014588,1995-04-01,Av. Shyris 388,0992602517
+Marco,Martínez,Ecuador,Cuenca,0648466092,1994-10-10,Av. Loja 664,0950490134
+Jorge,Chávez,Ecuador,Portoviejo,0850926189,1992-12-16,Calle Junín 196,0904337471
+Rodrigo,Castillo,Ecuador,Guayaquil,0300656709,1991-06-08,Calle Montalvo 560,0954947829
+Luis,Suárez,Ecuador,Quito,1503762484,1990-06-02,Calle Montalvo 622,0959960364
+Cristian,Romero,Ecuador,Cuenca,0356993840,2005-05-02,Calle Colón 861,0966128940
+Sofía,Silva,Ecuador,Ambato,1503733733,1998-12-26,Calle Cevallos 227,0970194043
+Sofía,Domínguez,Ecuador,Loja,1613952652,1992-12-23,Calle Montalvo 655,0973918532
+Sandra,Domínguez,Ecuador,Ambato,0448876862,2001-01-15,Av. República 479,0997613934
+Beatriz,Núñez,Ecuador,Loja,1412310573,1997-02-21,Av. Solano 661,0902469655
+Diego,Ruiz,Ecuador,Loja,1953373014,1992-08-13,Av. Patria 653,0910579699
+Camila,Delgado,Ecuador,Quito,1310092018,1995-06-05,Av. Patria 800,0965202610
+Melissa,Vega,Ecuador,Guayaquil,1731972046,2001-06-06,Av. 10 de Agosto 293,0954622169
+Jorge,Jiménez,Ecuador,Guayaquil,1522484128,1997-01-22,Av. Shyris 198,0953106129
+Adriana,Romero,Ecuador,Ambato,0657161386,2005-06-09,Av. América 67,0984939447
+Fernando,Ruiz,Ecuador,Cuenca,0548469345,2005-07-16,Calle Montalvo 354,0908878764
+Roberto,Torres,Ecuador,Ambato,1706540976,2005-06-24,Av. Eloy Alfaro 530,0955019139
+Diego,Cortés,Ecuador,Portoviejo,2005675174,1998-05-20,Calle Sucre 710,0974478929
+Daniella,Martínez,Ecuador,Manta,2304629500,1999-07-02,Av. Solano 287,0981785386
+Daniella,Cabrera,Ecuador,Guayaquil,2455994224,1995-09-07,Av. Patria 530,0931617271
+Andrés,Cruz,Ecuador,Quito,1747734638,1991-01-28,Av. República 654,0957747362
+Valeria,Martínez,Ecuador,Machala,1548503893,1999-07-27,Calle Cevallos 571,0977218663
+Luis,Ruiz,Ecuador,Ambato,0609398946,1995-07-06,Calle Montalvo 604,0941799486
+Mauricio,Cabrera,Ecuador,Portoviejo,0157026683,1993-04-20,Av. Solano 901,0954103070
+Pablo,Navarro,Ecuador,Guayaquil,2413172293,1997-12-10,Av. Amazonas 862,0969073503
+Andrea,Guerrero,Ecuador,Loja,0157481334,1998-01-27,Calle Olmedo 333,0903325391
+Liliana,Gómez,Ecuador,Quito,0517657698,2001-08-08,Av. 10 de Agosto 62,0984115811
+Gabriela,García,Ecuador,Manta,1534518418,2002-02-23,Calle 9 de Octubre 293,0936323893
+Javier,Carrillo,Ecuador,Portoviejo,0441087038,2004-10-18,Av. Eloy Alfaro 283,0979785817
+Arturo,Fuentes,Ecuador,Manta,0832244636,2003-09-09,Av. Eloy Alfaro 761,0954237373
+Adriana,Reyes,Ecuador,Cuenca,2317736805,1997-07-15,Av. Shyris 747,0994429456
+Andrea,Ríos,Ecuador,Manta,1946120092,2000-11-15,Av. Loja 271,0960376686
+Francisco,Carrillo,Ecuador,Portoviejo,0714861457,1998-07-04,Av. República 33,0914541433
+Francisco,González,Ecuador,Manta,0256372178,2000-10-08,Av. Patria 529,0979919772
+Gabriela,Carrillo,Ecuador,Ambato,1100193943,2001-07-25,Av. América 10,0989038126
+Gustavo,Castillo,Ecuador,Loja,1456473386,2001-06-27,Av. Eloy Alfaro 924,0949973958
+Sandra,Paredes,Ecuador,Loja,0656734357,1995-02-25,Av. España 243,0944815146
+Fernanda,Rojas,Ecuador,Ambato,2113012054,1991-02-21,Av. República 352,0995788317
+Paola,Martínez,Ecuador,Cuenca,2217844436,2000-04-08,Av. América 207,0964071358
+Isabella,Medina,Ecuador,Manta,1621907359,1991-04-28,Av. América 20,0912229604
+Jorge,Santana,Ecuador,Cuenca,2438674158,1990-02-20,Calle 9 de Octubre 834,0921901832
+Pablo,Rodríguez,Ecuador,Manta,1146554637,1990-05-25,Calle Colón 985,0970221837
+Fernando,Sánchez,Ecuador,Quito,2143686893,1990-12-07,Av. República 829,0918439342
+Pablo,Vargas,Ecuador,Quito,2404104677,1993-01-08,Calle Sucre 409,0909244883
+Carlos,Silva,Ecuador,Cuenca,1509776215,2001-07-19,Av. América 379,0900673567
+Mariana,Vargas,Ecuador,Loja,2117503561,1991-02-23,Calle Chimborazo 468,0982729854
+Carmen,Chávez,Ecuador,Cuenca,1018205417,2001-02-15,Calle Bolívar 656,0921032199
+Beatriz,Ruiz,Ecuador,Portoviejo,0928243237,2004-02-27,Av. República 653,0905289468
+Cristian,Ruiz,Ecuador,Machala,0642834097,2000-04-10,Av. Eloy Alfaro 974,0970146687
+Carmen,Peña,Ecuador,Machala,1707815997,1999-02-15,Calle Colón 978,0968796593
+María,Castro,Ecuador,Ambato,2411676063,2001-04-28,Av. 10 de Agosto 620,0994847583
+Melissa,Navarro,Ecuador,Loja,0350659322,1997-04-27,Calle Montalvo 155,0987807574
+Pablo,Aguilar,Ecuador,Portoviejo,1857285173,2000-05-28,Av. Solano 800,0952704064
+Enrique,Guerrero,Ecuador,Cuenca,1209334893,1993-07-09,Calle Montalvo 708,0901337900
+Patricia,Reyes,Ecuador,Portoviejo,0848398830,1994-08-02,Av. Shyris 475,0912709378
+Diego,Jiménez,Ecuador,Manta,0907346837,1993-03-08,Calle Sucre 738,0941443105
+Gustavo,Silva,Ecuador,Cuenca,2110938038,1995-01-05,Calle Montalvo 944,0900616789
+Óscar,Vega,Ecuador,Cuenca,1402706327,2000-03-12,Av. Amazonas 961,0950526552
+Alejandro,Jiménez,Ecuador,Quito,0552691750,1999-09-26,Calle 9 de Octubre 258,0974940251
+Alberto,Carrillo,Ecuador,Machala,0931368807,2000-02-11,Av. España 991,0991701323
+Valentina,Castro,Ecuador,Cuenca,2038137192,2005-04-13,Calle Cevallos 618,0994150887
+Sebastián,León,Ecuador,Machala,1152593529,1991-02-05,Av. Solano 654,0962326969
+Verónica,Suárez,Ecuador,Cuenca,0751246372,2000-03-25,Av. Loja 575,0900606669
+Sebastián,Rojas,Ecuador,Portoviejo,1742757410,2003-05-09,Av. España 319,0957739083
+Pablo,Peña,Ecuador,Guayaquil,0120983358,2000-03-07,Calle Aguirre 262,0966823329
+Carlos,Peña,Ecuador,Guayaquil,1824779993,1994-08-03,Calle Junín 587,0965692740
+Daniella,Ramos,Ecuador,Cuenca,1017219880,2000-11-23,Calle Sucre 118,0965251765
+Rodrigo,Torres,Ecuador,Quito,0610266892,2003-05-16,Calle Colón 623,0933097519
+Francisco,Ramírez,Ecuador,Cuenca,0637614181,2003-03-15,Calle Montalvo 289,0973982966
+Vicente,Santana,Ecuador,Machala,1112493349,2002-03-02,Av. Shyris 394,0943849344
+Andrea,Martínez,Ecuador,Guayaquil,0825010069,1991-12-08,Calle Montalvo 216,0914229165
+Vicente,Romero,Ecuador,Manta,2340870647,2000-02-02,Calle Bolívar 576,0940985618
+Eduardo,Medina,Ecuador,Quito,1910858099,1993-03-19,Calle Cevallos 924,0948715141
+Carolina,Morales,Ecuador,Guayaquil,2028114243,2005-03-01,Av. América 793,0928487479
+Alberto,Molina,Ecuador,Loja,0950303545,1995-09-13,Calle 9 de Octubre 177,0959568676
+Gabriela,Flores,Ecuador,Cuenca,1452785072,1990-05-15,Calle Sucre 522,0976523509
+Daniela,Medina,Ecuador,Quito,1211378110,2002-12-06,Calle Junín 844,0924500759
+Sebastián,Santana,Ecuador,Loja,0551889025,1995-01-05,Calle 9 de Octubre 774,0904507705
+Arturo,Cortés,Ecuador,Guayaquil,0155080591,2000-11-26,Av. 10 de Agosto 129,0973851155
+Fernanda,Fuentes,Ecuador,Guayaquil,1256907732,2002-12-08,Av. 10 de Agosto 34,0936680747
+Claudia,Ortiz,Ecuador,Quito,0402307094,1999-02-11,Calle Colón 334,0933676574
+Fernanda,Sánchez,Ecuador,Portoviejo,1003899554,1997-09-06,Av. Amazonas 247,0974988562
+Andrés,Gutiérrez,Ecuador,Loja,1709391997,1998-04-09,Av. Amazonas 211,0926987748
+Patricia,Campos,Ecuador,Machala,1230959247,2001-07-20,Calle Bolívar 46,0991132578
+Sebastián,Flores,Ecuador,Portoviejo,0210064721,2005-11-16,Av. Solano 170,0920820093
+Alejandro,Molina,Ecuador,Guayaquil,2354278034,2004-05-07,Calle Colón 826,0901356580
+Beatriz,Sánchez,Ecuador,Machala,2004520231,1990-12-16,Calle Sucre 242,0947821297
+Claudia,Silva,Ecuador,Manta,0937191807,1998-12-23,Av. República 670,0945512653
+María,Reyes,Ecuador,Guayaquil,1051959748,1995-12-22,Av. Patria 475,0929601347
+Adriana,Navarro,Ecuador,Manta,0110847092,1991-04-13,Av. España 922,0939420380
+Andrés,Paredes,Ecuador,Loja,1800176701,1998-10-11,Calle Aguirre 413,0961209907
+Arturo,Parra,Ecuador,Manta,0641849492,2000-10-06,Av. República 126,0989976097
+Camila,Sánchez,Ecuador,Loja,0807014675,2003-08-09,Av. Loja 389,0990974281
+Alberto,Castro,Ecuador,Machala,2424221824,2002-11-08,Av. Patria 923,0951416114
+Sebastián,Ramos,Ecuador,Guayaquil,2328429796,1990-09-23,Av. Patria 687,0978991918
+Carolina,Jiménez,Ecuador,Machala,1038644975,1996-11-13,Av. Shyris 41,0980506783
+Javier,Rojas,Ecuador,Guayaquil,2036206163,2005-05-20,Av. Patria 256,0952803551
+Fernanda,Ruiz,Ecuador,Cuenca,1407116498,1993-04-27,Av. 10 de Agosto 902,0936520788
+Javier,Sánchez,Ecuador,Machala,0349207647,2005-04-02,Calle Cevallos 507,0983837902
+Andrea,Cruz,Ecuador,Loja,1222966952,1998-02-26,Av. Eloy Alfaro 956,0939285450
+Melissa,Gutiérrez,Ecuador,Guayaquil,1741942716,2003-02-26,Av. 10 de Agosto 396,0992206083
+Alberto,Núñez,Ecuador,Portoviejo,2033045523,1992-08-26,Calle Cevallos 803,0991745621
+Valeria,Jiménez,Ecuador,Cuenca,1631156468,1999-02-08,Av. República 100,0936106378
+Melissa,Gómez,Ecuador,Machala,2339018323,2004-06-19,Calle Cevallos 288,0953815429
+Carmen,Pérez,Ecuador,Ambato,1252054497,2005-04-20,Av. España 471,0913247427
+Mariana,Ortiz,Ecuador,Machala,1147203747,2001-01-07,Calle Junín 811,0904942542
+Valentina,Núñez,Ecuador,Quito,1748520861,1999-11-05,Av. Solano 113,0961778362
+Karina,Bravo,Ecuador,Loja,2146556010,1994-06-28,Calle Colón 897,0966317934
+Óscar,Ramos,Ecuador,Machala,1116349059,1995-12-21,Calle Montalvo 864,0946283677
+Roberto,Rojas,Ecuador,Machala,1440198461,1994-01-28,Calle Montalvo 334,0935070990
+Karina,Torres,Ecuador,Quito,0637214016,2001-02-13,Av. Eloy Alfaro 383,0988493030
+Daniela,Carrillo,Ecuador,Cuenca,2421229440,2005-08-15,Calle Sucre 957,0961865173
+Cristian,Flores,Ecuador,Manta,0153740634,2004-05-04,Calle Montalvo 808,0913891900
+Alejandro,Medina,Ecuador,Cuenca,0340248509,2003-08-20,Calle Sucre 224,0953104433
+Carlos,Suárez,Ecuador,Machala,0536910680,2000-06-10,Av. Shyris 920,0923796753
+Isabella,Torres,Ecuador,Quito,1307118222,2004-10-23,Calle Aguirre 11,0984733534
+Beatriz,Ruiz,Ecuador,Loja,0942932997,1990-08-06,Calle 9 de Octubre 187,0987521430
+Enrique,Mendoza,Ecuador,Loja,1122610957,1990-04-21,Av. Patria 646,0926617143
+Adriana,Cabrera,Ecuador,Manta,0612007559,1996-05-18,Av. Solano 584,0913687116
+Sebastián,Ruiz,Ecuador,Manta,1227505326,1999-07-20,Calle Aguirre 85,0923933374
+Carlos,Ramírez,Ecuador,Guayaquil,1222209304,1993-04-22,Calle Colón 11,0962328806
+Karina,Campos,Ecuador,Loja,2146023698,1991-06-20,Calle Chimborazo 453,0960774618
+Natalia,Domínguez,Ecuador,Manta,2049259621,1993-07-21,Calle Olmedo 125,0976677316
+Luis,Parra,Ecuador,Manta,1858140336,1995-09-14,Av. España 193,0926818237
+Marco,Ortiz,Ecuador,Loja,0301215240,2001-07-17,Calle Colón 93,0973332434
+Javier,Gómez,Ecuador,Ambato,1945507547,1996-02-21,Calle Bolívar 686,0995352714
+Camila,Torres,Ecuador,Guayaquil,1315778140,1998-04-24,Calle Montalvo 711,0970175565
+Luis,López,Ecuador,Loja,1235682711,1991-02-06,Calle Junín 701,0989982117
+Mariana,Romero,Ecuador,Guayaquil,1248202275,1999-11-21,Calle Olmedo 527,0914421939
+Adriana,Guerrero,Ecuador,Portoviejo,2335023160,1993-08-25,Av. Solano 533,0903642304
+Arturo,Rojas,Ecuador,Loja,1834057976,1994-01-24,Av. República 426,0943334267
+Isabella,García,Ecuador,Ambato,1841251398,1996-09-01,Calle Sucre 212,0949310794
+Sofía,Morales,Ecuador,Quito,2142889613,1990-09-02,Calle Colón 428,0905556019
+Héctor,Castro,Ecuador,Manta,0552803710,2004-02-18,Calle Olmedo 805,0956567969
+Daniella,Peña,Ecuador,Quito,1500482144,2000-03-01,Calle Bolívar 782,0993565464
+Melissa,Núñez,Ecuador,Manta,1312300369,2005-07-28,Av. 10 de Agosto 136,0914641003
+Adriana,Santana,Ecuador,Manta,0850196759,2002-01-28,Av. Loja 984,0917742556
+Héctor,Gómez,Ecuador,Cuenca,0510991169,1992-03-05,Av. República 989,0903449716
+Luis,Bravo,Ecuador,Machala,1840108714,1990-01-19,Av. España 681,0904020655
+Patricia,Domínguez,Ecuador,Guayaquil,2035468681,2003-10-24,Av. Shyris 233,0999013286
+Vicente,Ríos,Ecuador,Cuenca,0344229273,1998-09-24,Calle Sucre 506,0930828532
+Vicente,Silva,Ecuador,Machala,0100379791,1996-12-02,Calle Bolívar 567,0905299850
+Marco,Jiménez,Ecuador,Cuenca,0224668277,1992-05-03,Calle Junín 654,0948770899
+Enrique,Cárdenas,Ecuador,Quito,2101639728,2003-04-23,Calle Olmedo 906,0914204342
+Gabriela,Domínguez,Ecuador,Ambato,1357046646,1996-12-13,Calle Junín 745,0952385705
+Isabella,Salazar,Ecuador,Quito,0252917521,1998-09-10,Av. Solano 845,0923266994
+Patricia,Campos,Ecuador,Quito,1711350650,2003-03-25,Av. Loja 412,0925969856
+Andrea,León,Ecuador,Guayaquil,0138346689,1992-10-19,Av. América 876,0952496324
+Verónica,Vásquez,Ecuador,Portoviejo,0702530809,1997-04-12,Calle Chimborazo 713,0946530429
+Beatriz,Cárdenas,Ecuador,Manta,1210847388,1991-12-16,Av. 10 de Agosto 624,0966987709
+Enrique,Castro,Ecuador,Ambato,1219284716,1994-12-15,Calle Montalvo 543,0913493339
+Héctor,Aguilar,Ecuador,Guayaquil,0650232994,1992-06-17,Calle 9 de Octubre 554,0969696357
+Karina,Gutiérrez,Ecuador,Cuenca,1831292931,2002-03-25,Calle Colón 428,0931092977
+Luis,Gutiérrez,Ecuador,Manta,1636708545,1990-02-10,Calle Junín 355,0901613892
+Javier,Gutiérrez,Ecuador,Manta,1010901922,1994-01-27,Calle Cevallos 383,0951401785
+Gustavo,Espinoza,Ecuador,Ambato,2013902800,1999-03-26,Av. España 289,0920454941
+Valeria,Romero,Ecuador,Manta,0656825528,2002-07-04,Calle Bolívar 86,0926627212
+Ricardo,Jiménez,Ecuador,Ambato,1726314659,1999-06-26,Calle Aguirre 750,0984534879
+Pablo,Parra,Ecuador,Manta,1641101504,1992-11-11,Av. Patria 342,0934178617
+Vicente,Vargas,Ecuador,Manta,1134337334,1999-04-24,Av. Solano 892,0915740524
+Gabriela,Ríos,Ecuador,Quito,1958332205,1991-07-24,Av. República 364,0940060448
+María,Cárdenas,Ecuador,Machala,0535537120,1999-06-09,Calle Sucre 870,0989325276
+Roberto,Torres,Ecuador,Guayaquil,1724803414,1995-03-06,Av. Shyris 262,0976167800
+Eduardo,Santana,Ecuador,Guayaquil,2125070181,1994-03-23,Calle Montalvo 687,0908630171
+Javier,Pérez,Ecuador,Cuenca,0701867954,1991-02-08,Calle Junín 449,0997050723
+Beatriz,Torres,Ecuador,Portoviejo,1642152811,2001-05-09,Av. América 72,0992151051
+Andrea,Campos,Ecuador,Manta,0407121474,2005-11-02,Calle Olmedo 307,0986758193
+Enrique,Moreno,Ecuador,Loja,1132767938,2001-12-25,Calle Colón 326,0927327107
+Óscar,Herrera,Ecuador,Machala,2155248418,1997-04-23,Av. República 815,0945145993
+Fernando,Gómez,Ecuador,Guayaquil,0227675568,2005-08-19,Av. República 603,0928158964
+Alejandro,Silva,Ecuador,Machala,2455881454,1991-09-21,Calle Chimborazo 78,0975532952
+Carmen,Salazar,Ecuador,Portoviejo,1559461783,1990-09-22,Calle 9 de Octubre 216,0989293012
+Mariana,Vásquez,Ecuador,Portoviejo,1721671533,2002-08-21,Av. Loja 833,0959417475
+Carolina,Torres,Ecuador,Manta,2258864889,1997-01-06,Av. Solano 687,0934035502
+Andrea,Medina,Ecuador,Loja,1339324236,1992-09-23,Calle Montalvo 767,0981833850
